@@ -4,14 +4,25 @@
 
 Les services publics font tourner la ville. Ils recrutent régulièrement : surveille les salons **recrutement** du Discord légal !
 
-## 🚓 LSPD — Los Santos Police Department
-Maintient l'ordre en ville : patrouilles, contrôles, enquêtes, interventions.
-- **Grades** : Cadet → Officier → Sergent → Lieutenant → Capitaine → Commandant
-- **Recrutement** : salon `🚓・recrutement-lspd`
+## 🚓 SASP — San Andreas State Police
+La police d'Élyra FA est la **SASP**. Elle maintient l'ordre partout dans l'État : patrouilles, contrôles, enquêtes, interventions. Elle est divisée en deux secteurs :
 
-## 🤠 BCSO — Blaine County Sheriff's Office
-Gère le comté de Blaine (Sandy Shores, Paleto Bay) et les zones rurales.
-- **Recrutement** : salon `🤠・recrutement-bcso`
+- 🏙️ **SASP Sud** : Los Santos et le sud de l'État
+- 🌵 **SASP Nord** : comté de Blaine (Sandy Shores, Paleto Bay) et les zones rurales
+
+### Hiérarchie de la SASP
+Du grade le plus haut au plus bas :
+
+| Corps | Grades |
+|---|---|
+| **Bureau du Chief of Police** | Chief Of Police → Assistant Chief Of Police → Deputy Chief Of Police |
+| **Corps de Commandement** | Commandant → Capitaine → Lieutenant |
+| **Corps d'Encadrement** | Sergent III → Sergent II → Sergent I → Senior Lead Officer |
+| **Corps d'Application** | Officier III → Officier II → Officier I → Rookie |
+
+> [!INFO] Tout nouvel agent commence **Rookie**. Les promotions sont décidées par le Bureau du Chief of Police et le Corps de Commandement.
+
+- **Recrutement** : surveille les salons de recrutement du Discord légal, ou ouvre un ticket **Services publics**.
 
 ## 🚑 EMS — Services médicaux
 Soigne, réanime et transporte les blessés. Indispensable à la ville !

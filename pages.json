@@ -1,0 +1,31 @@
+{
+  "sections": [
+    { "name": "Bienvenue", "pages": [
+      { "slug": "accueil", "title": "Accueil", "icon": "🏠" },
+      { "slug": "guide-debutant", "title": "Guide du débutant", "icon": "🚀" },
+      { "slug": "rejoindre", "title": "Rejoindre le serveur", "icon": "🎮" },
+      { "slug": "faq", "title": "FAQ", "icon": "❓" }
+    ]},
+    { "name": "Règlement", "pages": [
+      { "slug": "reglement-general", "title": "Règlement général", "icon": "📜" },
+      { "slug": "reglement-rp", "title": "Règles du RP", "icon": "🎭" },
+      { "slug": "reglement-legal", "title": "Règlement légal", "icon": "⚖️", "theme": "legal" },
+      { "slug": "reglement-illegal", "title": "Règlement illégal", "icon": "🔫", "theme": "illegal" }
+    ]},
+    { "name": "Côté légal", "pages": [
+      { "slug": "services-publics", "title": "Services publics", "icon": "🚓", "theme": "legal" },
+      { "slug": "entreprises", "title": "Entreprises", "icon": "🏢", "theme": "legal" }
+    ]},
+    { "name": "Côté illégal", "pages": [
+      { "slug": "organisations", "title": "Organisations", "icon": "🕶️", "theme": "illegal" },
+      { "slug": "territoires-guerres", "title": "Territoires & guerres", "icon": "🗺️", "theme": "illegal" },
+      { "slug": "darkweb", "title": "Darkweb & marché noir", "icon": "💰", "theme": "illegal" }
+    ]},
+    { "name": "Le serveur", "pages": [
+      { "slug": "boutique", "title": "Boutique", "icon": "🛒" },
+      { "slug": "staff", "title": "L'équipe", "icon": "👥" },
+      { "slug": "discord", "title": "Nos Discord & commandes", "icon": "💬" },
+      { "slug": "tickets", "title": "Support & tickets", "icon": "🎫" }
+    ]}
+  ]
+}

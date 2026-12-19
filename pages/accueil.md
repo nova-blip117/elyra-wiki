@@ -18,7 +18,7 @@
 ## Choisis ta voie
 
 :::cards
-- 🚓 | Services publics | LSPD, BCSO, EMS, gouvernement, justice | services-publics
+- 🚓 | Services publics | SASP Sud & Nord, EMS, gouvernement, justice | services-publics
 - 🏢 | Entreprises | Mécano, concession, taxi, restauration… | entreprises
 - 🕶️ | Organisations | Gangs, cartels, mafias | organisations
 - 🗺️ | Territoires | Contrôle de zones et guerres | territoires-guerres
